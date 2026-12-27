@@ -2,7 +2,7 @@
 
 
 
-MLOPS \& DATAOPS Lab - Exercise 2 - Developer B
+MLOPS & DATAOPS Lab - Exercise 2 - Developers B and C
 
 
 
