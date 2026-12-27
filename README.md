@@ -1,6 +1,6 @@
 # GitHub Conflict Check
 
-MLOPS & DATAOPS Lab - Exercise 2 - Developers B and C
+MLOPS & DATAOPS Lab - Exercise 2 - Developers B Update
 
 This repository demonstrates collaborative software development using Git and GitHub.
 
