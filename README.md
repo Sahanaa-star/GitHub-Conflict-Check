@@ -1,17 +1,19 @@
 # GitHub Conflict Check
 
-MLOPS & DATAOPS Lab - Exercise 2 - Developers B Update
+
+MLOPS & DATAOPS Lab - Exercise 2 - Developer B and C Update
 
 This repository demonstrates collaborative software development using Git and GitHub.
 
 ## Team Members
 
-- Student A - Repository Owner
-- Student B - Developer 1
-- Student C - Developer 2
+* Student A - Repository Owner
+* Student B - Developer 1
+* Student C - Developer 2
 
 ## Repository Structure
 
-- Src - Source code
-- Docs - Documentation
-- Tests - Testing files
+* Src - Source code
+* Docs - Documentation
+* Tests - Testing files
+
